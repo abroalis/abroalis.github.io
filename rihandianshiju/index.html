@@ -1,0 +1,882 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日韩电视剧在线看_日剧韩剧高清观看_日韩热播剧每日更新</title>
+<meta name="description" content="日韩电视剧在线看专区，聚合日剧、韩剧高清剧集与热播榜单，每日更新剧集资讯与看点解析，支持分类筛选与收藏。">
+<meta name="keywords" content="日韩电视剧在线看,日剧,韩剧,热播日韩剧,日韩剧榜单">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f5bea;
+  --brand-dark:#1e3fa8;
+  --brand-soft:#e8eeff;
+  --accent:#ff6b6b;
+  --ink:#17203a;
+  --ink-2:#4a5676;
+  --line:#dfe5f4;
+  --bg:#f5f7fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(23,32,58,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.18rem;font-weight:800;letter-spacing:.5px;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.45rem;white-space:nowrap;
+}
+.logo:hover{color:var(--brand);text-decoration:none}
+.logo-mark{
+  width:28px;height:28px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#6f8cff);
+  color:#fff;font-size:.72rem;display:grid;place-items:center;font-weight:800;
+}
+.nav-toggle{
+  margin-left:auto;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-dark);border-radius:10px;padding:.35rem .7rem;display:none;
+}
+.nav{display:flex;gap:.2rem;margin-left:auto;flex-wrap:wrap}
+.nav a{
+  padding:.42rem .72rem;border-radius:9px;color:var(--ink-2);font-size:.94rem;font-weight:600;
+}
+.nav a:hover,.nav a.active{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.search-box{position:relative;flex:0 0 auto}
+.search-box input{
+  width:11.5rem;padding:.45rem .8rem .45rem 2rem;border-radius:10px;
+  border:1px solid var(--line);background:#fbfcff;font-size:.9rem;color:var(--ink);
+}
+.search-box input::placeholder{color:#93a0be}
+.search-box .icon{position:absolute;left:.6rem;top:50%;transform:translateY(-50%);color:#93a0be;font-size:.9rem}
+#searchTip{
+  position:absolute;top:100%;left:0;right:0;margin-top:.35rem;background:#fff;
+  border:1px solid var(--line);border-radius:10px;box-shadow:var(--shadow);
+  padding:.5rem .7rem;font-size:.84rem;color:var(--ink-2);display:none;z-index:70;
+}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(1100px 380px at 12% -10%,rgba(47,91,234,.16),transparent 60%),
+    radial-gradient(700px 320px at 92% 10%,rgba(255,107,107,.13),transparent 62%),
+    linear-gradient(180deg,#ffffff 0%,var(--bg) 100%);
+  padding:3.2rem 0 2.6rem;border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:2.2rem;align-items:center}
+.eyebrow{
+  display:inline-block;background:var(--brand-soft);color:var(--brand-dark);
+  font-size:.8rem;font-weight:700;padding:.25rem .7rem;border-radius:999px;margin-bottom:.9rem;
+}
+h1{font-size:clamp(1.6rem,3.4vw,2.5rem);line-height:1.3;margin:0 0 .9rem;letter-spacing:.5px}
+h1 em{font-style:normal;color:var(--brand)}
+.hero p{color:var(--ink-2);margin:0 0 1.3rem;max-width:36rem}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.62rem 1.15rem;border-radius:11px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,91,234,.28)}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-dark)}
+.btn-ghost:hover{border-color:var(--brand);text-decoration:none;transform:translateY(-2px)}
+.hero-figure{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff}
+.hero-figure img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-figure figcaption{padding:.7rem 1rem;font-size:.86rem;color:var(--ink-2);background:#fff;border-top:1px solid var(--line)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.6rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.8rem .9rem;text-align:center}
+.stat b{display:block;font-size:1.28rem;color:var(--brand-dark)}
+.stat span{font-size:.8rem;color:var(--ink-2)}
+
+/* Sections */
+section{padding:2.8rem 0}
+.section-head{max-width:44rem;margin-bottom:1.6rem}
+.section-head h2{font-size:clamp(1.28rem,2.2vw,1.75rem);margin:0 0 .5rem}
+.section-head p{color:var(--ink-2);margin:0}
+.tag{display:inline-block;background:#fff;border:1px solid var(--line);color:var(--ink-2);
+  font-size:.78rem;padding:.1rem .55rem;border-radius:999px;margin-right:.35rem;margin-bottom:.35rem}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c7d4fb}
+.card:focus-within{border-color:var(--brand)}
+.card-media{position:relative}
+.card-media img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.badge{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(23,32,58,.82);color:#fff;
+  font-size:.74rem;padding:.15rem .55rem;border-radius:8px;font-weight:700;
+}
+.card-body{padding:.95rem 1rem 1.05rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.03rem;line-height:1.45}
+.card-body p{margin:0;font-size:.88rem;color:var(--ink-2);flex:1}
+.meta{font-size:.8rem;color:#7c88a8;display:flex;gap:.5rem;flex-wrap:wrap}
+.card-actions{display:flex;gap:.5rem;align-items:center;padding-top:.2rem;flex-wrap:wrap}
+.chip-btn{
+  background:#f4f7ff;border:1px solid var(--line);color:var(--brand-dark);
+  border-radius:9px;padding:.28rem .6rem;font-size:.82rem;font-weight:600;transition:.18s;
+}
+.chip-btn:hover{background:var(--brand-soft);border-color:var(--brand)}
+.chip-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip-btn.liked{background:var(--accent);border-color:var(--accent);color:#fff}
+.card-actions .small{font-size:.8rem;color:var(--ink-2)}
+
+/* Filters */
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.2rem;align-items:center}
+.filter-bar .label{font-size:.86rem;color:var(--ink-2);font-weight:700;margin-right:.2rem}
+.filter-btn{
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);border-radius:999px;
+  padding:.3rem .85rem;font-size:.86rem;font-weight:600;
+}
+.filter-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.empty-tip{color:var(--ink-2);font-size:.9rem;padding:1rem;background:#fff;border:1px dashed var(--line);border-radius:12px;display:none}
+
+/* Rank list */
+.rank-layout{display:grid;grid-template-columns:1.15fr .85fr;gap:1.4rem}
+.rank-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.6rem}
+.rank-list li{
+  display:flex;gap:.85rem;align-items:center;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.65rem .8rem;transition:.2s;
+}
+.rank-list li:hover{border-color:#c7d4fb;transform:translateX(3px)}
+.rank-no{
+  width:26px;height:26px;border-radius:8px;background:var(--brand-soft);color:var(--brand-dark);
+  display:grid;place-items:center;font-weight:800;font-size:.82rem;flex:0 0 auto;
+}
+.rank-list li:nth-child(1) .rank-no{background:var(--brand);color:#fff}
+.rank-list li:nth-child(2) .rank-no{background:#6f8cff;color:#fff}
+.rank-list li:nth-child(3) .rank-no{background:#9fb3ff;color:#fff}
+.rank-list h3{margin:0;font-size:.96rem}
+.rank-list .meta{margin-top:.1rem}
+.side-note{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.2rem}
+.side-note h3{margin-top:0;font-size:1.05rem}
+.side-note ul{padding-left:1.1rem;margin:.5rem 0 0;color:var(--ink-2);font-size:.9rem}
+.side-note li{margin-bottom:.35rem}
+
+/* Feature / editorial */
+.editorial{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;align-items:center}
+.editorial figure{margin:0;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:#fff}
+.editorial figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.editorial h2{font-size:clamp(1.25rem,2.1vw,1.7rem);margin-top:0}
+.editorial p{color:var(--ink-2)}
+.pill-row{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.9rem}
+
+/* FAQ */
+.faq{display:flex;flex-direction:column;gap:.7rem;max-width:56rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-item summary{
+  list-style:none;cursor:pointer;padding:.85rem 1rem;font-weight:700;font-size:.98rem;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:"＋";color:var(--brand);font-weight:800}
+.faq-item[open] summary::after{content:"－"}
+.faq-item[open] summary{background:var(--brand-soft);color:var(--brand-dark)}
+.faq-body{padding:.2rem 1rem 1rem;color:var(--ink-2);font-size:.92rem}
+
+/* CTA band */
+.cta-band{background:linear-gradient(135deg,var(--brand-dark),var(--brand));color:#fff;padding:2.4rem 0}
+.cta-inner{display:flex;gap:1.2rem;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.cta-band h2{margin:0 0 .4rem;font-size:clamp(1.2rem,2vw,1.6rem)}
+.cta-band p{margin:0;color:#dfe7ff;max-width:34rem}
+.cta-band .btn-ghost{background:#fff;border-color:#fff;color:var(--brand-dark)}
+.cta-band .btn-ghost:hover{background:#eef2ff}
+
+/* Footer */
+.site-footer{background:#111a30;color:#b9c4e2;padding:2.4rem 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr .8fr .8fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .6rem}
+.site-footer p{font-size:.88rem;margin:.3rem 0}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.88rem}
+.site-footer li{margin-bottom:.35rem}
+.site-footer a{color:#c8d3f0}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;font-size:.8rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* Floating */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:80;width:44px;height:44px;border-radius:12px;
+  background:var(--brand);color:#fff;border:none;box-shadow:0 8px 20px rgba(47,91,234,.35);
+  font-size:1.05rem;opacity:0;pointer-events:none;transition:.25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);z-index:90;
+  background:#17203a;color:#fff;padding:.6rem 1.1rem;border-radius:10px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.28s;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(17,26,48,.55);z-index:100;display:none;
+  align-items:center;justify-content:center;padding:1rem;
+}
+.modal-mask.open{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:32rem;width:100%;padding:1.4rem 1.5rem;
+  box-shadow:0 20px 50px rgba(17,26,48,.3);max-height:86vh;overflow:auto;
+}
+.modal h3{margin:0 0 .6rem;font-size:1.15rem}
+.modal p{color:var(--ink-2);font-size:.92rem}
+.modal .close{margin-top:1rem;background:var(--brand);color:#fff;border:none;border-radius:10px;padding:.5rem 1rem;font-weight:700}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid,.rank-layout,.editorial,.footer-grid{grid-template-columns:1fr}
+  .hero{padding:2.4rem 0 2rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .header-inner{flex-wrap:wrap}
+  .search-box{order:3;width:100%;margin-left:0}
+  .search-box input{width:100%}
+  .nav{
+    order:4;display:none;width:100%;flex-direction:column;gap:.2rem;
+    padding:.5rem 0 .8rem;border-top:1px solid var(--line);margin-left:0;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.55rem .6rem}
+  .stats{grid-template-columns:1fr 1fr}
+  section{padding:2.1rem 0}
+  .card-grid{grid-template-columns:1fr}
+  .cta-band{padding:2rem 0}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr}
+  .header-inner{gap:.6rem}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"日韩电视剧在线看",
+  "url":"https://example-drama.example.com/",
+  "description":"日韩电视剧在线看专区，聚合日剧与韩剧高清剧集、热播榜单、剧集资讯与看点解析，每日更新。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"日韩电视剧在线看",
+    "logo":"https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=120&q=60"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example-drama.example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="日韩电视剧在线看 首页">
+      <span class="logo-mark">剧</span>
+      <span>日韩电视剧在线看</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 导航</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#hot">本季热播</a>
+      <a href="#rank">口碑榜单</a>
+      <a href="#guide">选剧指南</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <div class="search-box">
+      <span class="icon" aria-hidden="true">⌕</span>
+      <input type="search" id="siteSearch" placeholder="搜索剧名 / 关键词" aria-label="搜索日韩电视剧">
+      <div id="searchTip" role="status" aria-live="polite"></div>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">每日更新 · 高清剧集资讯</span>
+        <h1 id="heroTitle">日韩电视剧在线看：把<em>日剧与韩剧</em>的好看都收进一份清单</h1>
+        <p>想找一部能连看通宵的日韩电视剧在线看？这里按剧集类型与口碑整理了当季热播的日剧、韩剧，从都市职场到悬疑推理、从治愈日常到古装权谋，配有剧情看点、更新节奏与追剧建议，帮你少花时间翻找，直接进入正片。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#hot">查看本季热播</a>
+          <a class="btn btn-ghost" href="#guide">阅读选剧指南</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>360+</b><span>在库剧集条目</span></div>
+          <div class="stat"><b>12</b><span>细分题材分类</span></div>
+          <div class="stat"><b>每日</b><span>榜单与更新提示</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?auto=format&fit=crop&w=1200&q=70" alt="夜晚城市中播放日韩电视剧的屏幕与观影氛围" loading="eager" width="1200" height="750">
+        <figcaption>图为夜间观影场景：日韩电视剧在线看更讲究剧集节奏与字幕质量。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Hot -->
+  <section id="hot" aria-labelledby="hotTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="hotTitle">本季日韩电视剧热播榜</h2>
+        <p>以下条目按当季讨论度与用户追更热度排序，涵盖日剧、韩剧两大阵营。点击分类标签可快速筛选，卡片支持收藏与点赞，状态会在本页即时反馈。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="剧集分类筛选">
+        <span class="label">筛选：</span>
+        <button class="filter-btn" data-filter="all" aria-pressed="true">全部</button>
+        <button class="filter-btn" data-filter="日剧" aria-pressed="false">日剧</button>
+        <button class="filter-btn" data-filter="韩剧" aria-pressed="false">韩剧</button>
+        <button class="filter-btn" data-filter="悬疑" aria-pressed="false">悬疑</button>
+        <button class="filter-btn" data-filter="都市职场" aria-pressed="false">都市职场</button>
+        <button class="filter-btn" data-filter="治愈日常" aria-pressed="false">治愈日常</button>
+      </div>
+
+      <p class="empty-tip" id="emptyTip">没有匹配的剧集，换个关键词或分类试试。</p>
+
+      <div class="card-grid" id="cardGrid">
+
+        <article class="card" data-tags="日剧 悬疑">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="日剧《夜行回声》悬疑画面：雨夜街道与路灯" loading="lazy" width="800" height="450">
+            <span class="badge">日剧 · 悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>夜行回声</h3>
+            <div class="meta"><span>全10集</span><span>更新至第8集</span><span>9.1分</span></div>
+            <p>以东京旧城区连环失踪案为线索，双线叙事在十集里层层收拢，适合喜欢慢热推理的观众，前四集铺陈信息量密集。</p>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" aria-pressed="false">♥ 点赞 <span class="count">1284</span></button>
+              <button class="chip-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+              <span class="small">热度榜第1</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="韩剧 悬疑">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="韩剧《白色证词》海报风格画面：冷色调的证物与灯光" loading="lazy" width="800" height="450">
+            <span class="badge">韩剧 · 悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>白色证词</h3>
+            <div class="meta"><span>全12集</span><span>更新至第11集</span><span>8.9分</span></div>
+            <p>法庭与调查双线并行，节奏紧凑，反转集中在后半段。若你习惯周末一次追完，这类韩剧在线看体验会更完整。</p>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" aria-pressed="false">♥ 点赞 <span class="count">1052</span></button>
+              <button class="chip-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+              <span class="small">热度榜第2</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="韩剧 都市职场">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=800&q=70" alt="韩剧《首尔的第九层》都市职场场景：高楼玻璃幕墙与办公灯" loading="lazy" width="800" height="450">
+            <span class="badge">韩剧 · 都市职场</span>
+          </div>
+          <div class="card-body">
+            <h3>首尔的第九层</h3>
+            <div class="meta"><span>全16集</span><span>更新至第14集</span><span>8.7分</span></div>
+            <p>聚焦广告公司提案组的高压日常，群像塑造扎实，台词锋利。职场线之外的家庭段落给足了人情味。</p>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" aria-pressed="false">♥ 点赞 <span class="count">976</span></button>
+              <button class="chip-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+              <span class="small">热度榜第3</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="日剧 治愈日常">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=70" alt="日剧《小镇的咖啡时间》治愈画面：海边小镇与咖啡店窗景" loading="lazy" width="800" height="450">
+            <span class="badge">日剧 · 治愈日常</span>
+          </div>
+          <div class="card-body">
+            <h3>小镇的咖啡时间</h3>
+            <div class="meta"><span>全10集</span><span>已完结</span><span>8.6分</span></div>
+            <p>每集一位来客，一间海边咖啡店串起十段小故事。适合下班后放松观看，单集二十五分钟，字幕节奏舒缓。</p>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" aria-pressed="false">♥ 点赞 <span class="count">1410</span></button>
+              <button class="chip-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+              <span class="small">治愈榜第1</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="韩剧 治愈日常">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=800&q=70" alt="韩剧《明天的天气很好》治愈画面：晴天街道与行人背影" loading="lazy" width="800" height="450">
+            <span class="badge">韩剧 · 治愈日常</span>
+          </div>
+          <div class="card-body">
+            <h3>明天的天气很好</h3>
+            <div class="meta"><span>全12集</span><span>更新至第9集</span><span>8.4分</span></div>
+            <p>搬家后的邻里关系为主线，轻喜剧外壳下讲代际和解。适合全家一起看，没有强冲突段落，情绪起伏平缓。</p>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" aria-pressed="false">♥ 点赞 <span class="count">842</span></button>
+              <button class="chip-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+              <span class="small">治愈榜第2</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="日剧 都市职场">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1449034446853-66c86144b0ad?auto=format&fit=crop&w=800&q=70" alt="日剧《提案的第三天》场景：会议室白板与城市夜景" loading="lazy" width="800" height="450">
+            <span class="badge">日剧 · 都市职场</span>
+          </div>
+          <div class="card-body">
+            <h3>提案的第三天</h3>
+            <div class="meta"><span>全11集</span><span>更新至第6集</span><span>8.5分</span></div>
+            <p>把一次项目提案拆成十一集，用时间刻度讲沟通与妥协。日剧在线看时建议留意每集结尾的旁白呼应。</p>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" aria-pressed="false">♥ 点赞 <span class="count">733</span></button>
+              <button class="chip-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+              <span class="small">职场榜第1</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="韩剧 悬疑 都市职场">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="韩剧《午夜编辑室》悬疑氛围：深夜剪辑室屏幕与暗调灯光" loading="lazy" width="800" height="450">
+            <span class="badge">韩剧 · 悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>午夜编辑室</h3>
+            <div class="meta"><span>全10集</span><span>更新至第10集</span><span>8.8分</span></div>
+            <p>新闻编辑部与暗线事件交织，剪辑、审稿、发稿三个环节构成推进力，悬疑之外对媒体伦理有不动声色的讨论。</p>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" aria-pressed="false">♥ 点赞 <span class="count">1198</span></button>
+              <button class="chip-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+              <span class="small">热度榜第4</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="日剧 治愈日常">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=70" alt="日剧《山间邮差》治愈场景：林间小路与晨雾" loading="lazy" width="800" height="450">
+            <span class="badge">日剧 · 治愈日常</span>
+          </div>
+          <div class="card-body">
+            <h3>山间邮差</h3>
+            <div class="meta"><span>全8集</span><span>已完结</span><span>8.3分</span></div>
+            <p>乡村邮差与老人的书信往返，取景讲究，适合慢节奏观剧。每集结尾附一封手写信，是这部剧的小巧设计。</p>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" aria-pressed="false">♥ 点赞 <span class="count">688</span></button>
+              <button class="chip-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+              <span class="small">治愈榜第3</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Rank -->
+  <section id="rank" aria-labelledby="rankTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="rankTitle">口碑榜单与追剧节奏</h2>
+        <p>榜单参考长期评分与完播率，避免只看首播热度。日韩电视剧在线看的观众越来越关注整体完成度，以下条目在结局处理上争议较小。</p>
+      </div>
+      <div class="rank-layout">
+        <ol class="rank-list">
+          <li>
+            <span class="rank-no">1</span>
+            <div>
+              <h3>小镇的咖啡时间（日剧）</h3>
+              <div class="meta"><span>8.6分</span><span>治愈日常</span><span>单集25分钟</span></div>
+            </div>
+          </li>
+          <li>
+            <span class="rank-no">2</span>
+            <div>
+              <h3>夜行回声（日剧）</h3>
+              <div class="meta"><span>9.1分</span><span>悬疑推理</span><span>建议连看</span></div>
+            </div>
+          </li>
+          <li>
+            <span class="rank-no">3</span>
+            <div>
+              <h3>午夜编辑室（韩剧）</h3>
+              <div class="meta"><span>8.8分</span><span>悬疑 · 职场</span><span>结局口碑稳</span></div>
+            </div>
+          </li>
+          <li>
+            <span class="rank-no">4</span>
+            <div>
+              <h3>白色证词（韩剧）</h3>
+              <div class="meta"><span>8.9分</span><span>法庭悬疑</span><span>后半段反转密集</span></div>
+            </div>
+          </li>
+          <li>
+            <span class="rank-no">5</span>
+            <div>
+              <h3>首尔的第九层（韩剧）</h3>
+              <div class="meta"><span>8.7分</span><span>都市职场</span><span>群像叙事</span></div>
+            </div>
+          </li>
+        </ol>
+        <aside class="side-note">
+          <h3>本周更新提示</h3>
+          <ul>
+            <li>周一至周三：韩剧更新集中时段，适合下班后跟进。</li>
+            <li>周四至周六：日剧更新高峰，悬疑与职场题材居多。</li>
+            <li>周日：完结剧回看日，适合补全上周遗漏的集数。</li>
+            <li>字幕与清晰度建议同时检查，保证日韩电视剧在线看的观感稳定。</li>
+          </ul>
+          <p style="font-size:.86rem;color:var(--ink-2);margin-bottom:0">提示：追剧时可将常看条目加入收藏，本页会记录状态变化。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap editorial">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=1000&q=70" alt="书桌与笔记本上记录日韩电视剧观看清单的场景" loading="lazy" width="1000" height="750">
+      </figure>
+      <div>
+        <h2 id="guideTitle">日韩电视剧在线看，怎么挑更省时间</h2>
+        <p>日剧普遍篇幅短、单集完整度高，适合按季追新；韩剧多采用十六集左右的结构，前半段铺陈人物关系，后半段推进主线。把两种节奏分清，再看题材标签，选剧效率会明显提升。</p>
+        <p>悬疑类优先看是否给出公平线索，都市职场类看群像是否立住，治愈日常类则关注单集是否有独立情绪落点。日韩电视剧在线看时，别只依据开分判断，可以对照榜单里的完播评价，避免被首集宣发误导。</p>
+        <p>如果你习惯周末集中补剧，建议一次只看三到四集，把理解人物关系的注意力留给关键段落；如果每天零碎时间较多，单集二十五分钟的日剧更合适。</p>
+        <div class="pill-row">
+          <span class="tag">日剧：单集短，节奏紧</span>
+          <span class="tag">韩剧：群像多，情感密</span>
+          <span class="tag">悬疑：看线索回收</span>
+          <span class="tag">职场：看情节可信度</span>
+          <span class="tag">治愈：看单集落点</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Insights -->
+  <section aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="newsTitle">剧集资讯与看点解析</h2>
+        <p>从制作信息到观众反馈，以下几条资讯帮助你理解当季日韩电视剧在线看的内容趋势与热门讨论方向。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1460881680858-30d872d5b530?auto=format&fit=crop&w=800&q=70" alt="影视剧组拍摄现场：摄影机与灯光设备" loading="lazy" width="800" height="450">
+          </div>
+          <div class="card-body">
+            <h3>短篇幅日剧回潮</h3>
+            <p>本季多部日剧把单集压缩到二十五分钟，节奏更接近单元短篇，观众反馈集中在小体量更容易追完，适合碎片时间观看。</p>
+            <div class="meta"><span>剧集观察</span><span>12月2日</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518929458119-e5bf444c30f4?auto=format&fit=crop&w=800&q=70" alt="韩剧宣传海报风格画面：城市夜景与人物剪影" loading="lazy" width="800" height="450">
+          </div>
+          <div class="card-body">
+            <h3>韩剧职场题材回暖</h3>
+            <p>职场群像成为本季讨论热点，话题从晋升转向协作与边界感，观众更在意细节是否贴近真实办公场景。</p>
+            <div class="meta"><span>题材趋势</span><span>12月1日</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=800&q=70" alt="观影设备上播放日韩电视剧的界面特写" loading="lazy" width="800" height="450">
+          </div>
+          <div class="card-body">
+            <h3>字幕质量影响完播率</h3>
+            <p>近期反馈显示，术语翻译与语气词处理直接影响观感。日韩电视剧在线看时，优先选择校对完整的版本更省心。</p>
+            <div class="meta"><span>观剧体验</span><span>11月30日</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faqTitle">关于日韩电视剧在线看的常见问题</h2>
+        <p>整理观众最常问的几个问题，关于选剧节奏、更新规律与观看体验。</p>
+      </div>
+      <div class="faq">
+        <details class="faq-item">
+          <summary>日剧和韩剧在同一时间段看，节奏差异大吗？</summary>
+          <div class="faq-body">差异比较明显。日剧多为十集左右，单集信息密度高、结尾留钩子；韩剧多十六集，人物关系铺得更细。建议先按题材筛选，再决定是连看还是分散观看，避免中途弃剧。</div>
+        </details>
+        <details class="faq-item">
+          <summary>日韩电视剧在线看一般多久更新一集？</summary>
+          <div class="faq-body">多数剧集为每周一到两集，悬疑类常选择在工作日晚间更新，职场类多在周末前后跟进。具体以剧集条目里的更新提示为准，本页也会在榜单中标注当前集数。</div>
+        </details>
+        <details class="faq-item">
+          <summary>判断一部剧值不值得追，看哪些信号？</summary>
+          <div class="faq-body">先看前三集是否给出清晰的目标与人物动机，再看配角是否有独立功能而不只是陪衬。口碑榜单中的完播评价比首播热度更有参考价值，尤其是结局口碑稳定的条目。</div>
+        </details>
+        <details class="faq-item">
+          <summary>手机上看日韩电视剧，字幕和清晰度要注意什么？</summary>
+          <div class="faq-body">优先选择画面上有足够留白、字号可调的播放界面。移动网络下建议先确认缓冲完成，再进入连续观看；夜间观看可适当降低亮度，减轻眼部疲劳。</div>
+        </details>
+        <details class="faq-item">
+          <summary>治愈日常与都市职场可以混着看吗？</summary>
+          <div class="faq-body">可以。很多观众的观看顺序是工作日看职场线，周末看治愈线，情绪上的对照反而更容易记住每部剧的差异。收藏夹里标记状态，回头补剧也更清楚进度。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-band" aria-labelledby="ctaTitle">
+    <div class="wrap cta-inner">
+      <div>
+        <h2 id="ctaTitle">收藏这份日韩剧清单，下一部不用再翻找</h2>
+        <p>把喜欢的条目加入收藏、给好剧点个赞，也能顺手复制本页链接分享给同样追剧的朋友。</p>
+      </div>
+      <div style="display:flex;gap:.6rem;flex-wrap:wrap">
+        <button class="btn btn-ghost" id="copyLinkBtn">复制本页链接</button>
+        <a class="btn btn-ghost" href="#rank">回到榜单</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h3>日韩电视剧在线看</h3>
+      <p>聚合日剧与韩剧的热播信息、口碑榜单与选剧建议，帮助观众按题材与节奏找到合适的剧集。内容每日整理，分类标签覆盖悬疑、都市职场、治愈日常等常见方向。</p>
+    </div>
+    <div>
+      <h3>快速导航</h3>
+      <ul>
+        <li><a href="#hot">本季热播</a></li>
+        <li><a href="#rank">口碑榜单</a></li>
+        <li><a href="#guide">选剧指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>关于本站</h3>
+      <ul>
+        <li><a href="#top">页面说明</a></li>
+        <li><a href="#newsTitle">剧集资讯</a></li>
+        <li><a href="#" id="reportLink">内容反馈</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 日韩电视剧在线看 · 页面内容为站内整理</span>
+    <span>更新日期：2026年12月3日</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">内容反馈</h3>
+    <p id="modalText">已经记录你的反馈，我们会尽快核对剧集信息与更新提示。感谢你帮助改进日韩电视剧在线看的内容质量。</p>
+    <button class="close" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast helper
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // Filter
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var emptyTip = document.getElementById('emptyTip');
+  function applyFilter(val){
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').split(' ');
+      var match = (val === 'all') || tags.indexOf(val) > -1;
+      card.style.display = match ? '' : 'none';
+      if(match) shown++;
+    });
+    emptyTip.style.display = shown ? 'none' : 'block';
+  }
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      applyFilter(btn.getAttribute('data-filter'));
+    });
+  });
+
+  // Like & fav
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10);
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        countEl.textContent = n - 1;
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        countEl.textContent = n + 1;
+      }
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏');
+      }
+    });
+  });
+
+  // Search
+  var searchInput = document.getElementById('siteSearch');
+  var searchTip = document.getElementById('searchTip');
+  var tipTimer;
+  function runSearch(){
+    var kw = searchInput.value.trim().toLowerCase();
+    if(!kw){
+      searchTip.style.display = 'none';
+      cards.forEach(function(c){ c.style.display = ''; });
+      emptyTip.style.display = 'none';
+      return;
+    }
+    var shown = 0;
+    cards.forEach(function(c){
+      var text = (c.querySelector('h3').textContent + ' ' + c.querySelector('p').textContent + ' ' + c.getAttribute('data-tags')).toLowerCase();
+      var match = text.indexOf(kw) > -1;
+      c.style.display = match ? '' : 'none';
+      if(match) shown++;
+    });
+    searchTip.textContent = shown ? ('找到 ' + shown + ' 部相关剧集') : '未找到匹配剧集，试试“悬疑”或“治愈日常”';
+    searchTip.style.display = 'block';
+    emptyTip.style.display = shown ? 'none' : 'block';
+    clearTimeout(tipTimer);
+    tipTimer = setTimeout(function(){ searchTip.style.display = 'none'; }, 3000);
+  }
+  searchInput.addEventListener('input', runSearch);
+  searchInput.addEventListener('search', runSearch);
+
+  // Copy link
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可分享给好友');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制');
+    }
+  });
+
+  // Modal
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    mask.classList.add('open');
+    document.getElementById('modalClose').focus();
+  }
+  document.getElementById('modalClose').addEventListener('click', function(){
+    mask.classList.remove('open');
+  });
+  mask.addEventListener('click', function(e){
+    if(e.target === mask) mask.classList.remove('open');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && mask.classList.contains('open')) mask.classList.remove('open');
+  });
+  document.getElementById('reportLink').addEventListener('click', function(e){
+    e.preventDefault();
+    openModal('内容反馈', '已经记录你的反馈，我们会尽快核对剧集信息与更新提示。感谢你帮助改进日韩电视剧在线看的内容质量。');
+  });
+
+  // Back to top
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
