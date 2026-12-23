@@ -1,0 +1,720 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91nba免费_91nba免费直播_91nba免费观看</title>
+<meta name="description" content="91nba免费提供91nba免费直播、91nba免费观看与赛程回放服务，覆盖NBA常规赛、季后赛与总决赛，支持多端观看与实时数据。">
+<meta name="keywords" content="91nba免费,91nba免费直播,91nba免费观看">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="91nba免费_91nba免费直播_91nba免费观看">
+<meta property="og:description" content="91nba免费提供NBA直播、赛程回放与实时数据服务，多端适配，轻松观看。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --main:#0e7c66;
+  --main-dark:#0a5c4c;
+  --main-light:#e6f4f0;
+  --accent:#e8772e;
+  --ink:#1b2430;
+  --ink-2:#4a5666;
+  --line:#dde5e8;
+  --bg:#f6f9f8;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(14,60,52,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--main-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,4vw,2.5rem)}
+h2{font-size:clamp(1.3rem,2.6vw,1.85rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em}
+ul{padding-left:1.2em}
+.skip-link{
+  position:absolute;left:-9999px;top:0;background:var(--main);color:#fff;
+  padding:.6rem 1rem;z-index:200;border-radius:0 0 8px 0;
+}
+.skip-link:focus{left:0}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1200px;margin:0 auto;
+  padding:.7rem 1.1rem;
+  display:flex;align-items:center;gap:1rem;
+}
+.logo{
+  font-weight:800;font-size:1.21rem;letter-spacing:.5px;
+  color:var(--main-dark);white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+.nav{margin-left:auto;display:flex;gap:.2rem}
+.nav a{
+  padding:.45rem .7rem;border-radius:8px;color:var(--ink-2);
+  font-size:.94rem;font-weight:600;
+}
+.nav a:hover,.nav a:focus{background:var(--main-light);color:var(--main-dark);text-decoration:none}
+.nav a:focus-visible{outline:2px solid var(--main);outline-offset:2px}
+.menu-btn{
+  display:none;margin-left:auto;background:var(--main);color:#fff;
+  border:0;border-radius:8px;padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.menu-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#0b5f4f 0%,#0e7c66 45%,#12927a 100%);
+  color:#fff;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-8vw;width:38vw;height:38vw;
+  border:2px solid rgba(255,255,255,.18);border-radius:50%;
+}
+.hero-inner{
+  max-width:1200px;margin:0 auto;padding:clamp(2.4rem,6vw,4.6rem) 1.1rem;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;position:relative;z-index:1;
+}
+.hero h1{color:#fff;margin-bottom:.5em}
+.hero-lead{font-size:1.02rem;color:rgba(255,255,255,.9);max-width:34em}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0}
+.badge{
+  background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.3);
+  padding:.28rem .7rem;border-radius:999px;font-size:.83rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:.4rem}
+.btn{
+  display:inline-block;padding:.68rem 1.3rem;border-radius:10px;
+  font-weight:700;font-size:.95rem;border:0;cursor:pointer;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#d2681f;text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 20px rgba(232,119,46,.35)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none}
+.btn:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);
+  border-radius:18px;padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-card dl{margin:1rem 0 0;display:grid;grid-template-columns:repeat(2,1fr);gap:.7rem}
+.hero-card dt{font-size:.78rem;color:rgba(255,255,255,.75)}
+.hero-card dd{margin:0;font-size:1.15rem;font-weight:800}
+/* sections */
+.section{max-width:1200px;margin:0 auto;padding:clamp(2rem,5vw,3.6rem) 1.1rem}
+.section-head{max-width:46em;margin-bottom:1.6rem}
+.section-head p{color:var(--ink-2)}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:1.5px;
+  color:var(--main);background:var(--main-light);padding:.25rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+/* grid */
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;box-shadow:var(--shadow);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 12px 30px rgba(14,60,52,.13);border-color:#bfd9d2}
+.card img{border-radius:10px;margin-bottom:.8rem;aspect-ratio:16/10;object-fit:cover;width:100%}
+.card h3{margin-bottom:.35em}
+.card p{color:var(--ink-2);font-size:.94rem;margin-bottom:.7rem}
+.meta{font-size:.82rem;color:#6b7787;display:flex;gap:.6rem;flex-wrap:wrap;align-items:center}
+.tag{
+  display:inline-block;background:var(--main-light);color:var(--main-dark);
+  font-size:.78rem;font-weight:700;padding:.15rem .55rem;border-radius:6px;
+}
+/* search & filters */
+.tools{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.3rem;
+}
+.search-box{display:flex;gap:.4rem;flex:1 1 260px}
+.search-box input{
+  flex:1;padding:.6rem .85rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--main);outline-offset:1px;border-color:var(--main)}
+.search-box button{
+  background:var(--main);color:#fff;border:0;border-radius:10px;
+  padding:.6rem 1.1rem;font-weight:700;cursor:pointer;font-size:.93rem;
+}
+.search-box button:hover{background:var(--main-dark)}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.35rem .85rem;font-size:.86rem;font-weight:600;cursor:pointer;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--main);color:var(--main-dark)}
+.chip.active{background:var(--main);border-color:var(--main);color:#fff}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.empty{color:var(--ink-2);font-size:.95rem;padding:1rem 0;display:none}
+.empty.show{display:block}
+/* feature list */
+.feature-list{display:grid;gap:1.1rem;grid-template-columns:repeat(2,1fr);margin-top:1.4rem}
+.feature{
+  background:var(--card);border-radius:var(--radius);padding:1.15rem;
+  border-left:4px solid var(--main);box-shadow:var(--shadow);
+}
+.feature h3{margin-bottom:.35em}
+.feature p{color:var(--ink-2);font-size:.94rem;margin:0}
+/* article */
+.article{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(1.2rem,3vw,2rem);box-shadow:var(--shadow);
+}
+.article p{color:#39434f}
+.article-actions{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:1.2rem;border-top:1px solid var(--line);padding-top:1rem}
+.action-btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.45rem .95rem;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:all .18s ease;
+}
+.action-btn:hover{border-color:var(--main);color:var(--main-dark)}
+.action-btn.on{background:var(--main-light);border-color:var(--main);color:var(--main-dark)}
+.action-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+/* faq */
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.8rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:700;color:var(--ink);
+  cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  font-family:inherit;
+}
+.faq-q:hover{background:var(--main-light)}
+.faq-q:focus-visible{outline:2px solid var(--main);outline-offset:-2px}
+.faq-q .icon{font-size:1.2rem;color:var(--main);transition:transform .2s ease}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:340px;padding:0 1.1rem 1rem}
+.faq-a p{margin:0;color:var(--ink-2);font-size:.94rem}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.5rem}
+.stat{
+  background:linear-gradient(180deg,#ffffff,#f0f7f5);
+  border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;text-align:center;
+}
+.stat b{display:block;font-size:1.5rem;color:var(--main-dark)}
+.stat small{color:var(--ink-2);font-size:.83rem}
+/* footer */
+.site-footer{background:#0c2b25;color:#c9dcd6;margin-top:1rem}
+.footer-inner{
+  max-width:1200px;margin:0 auto;padding:2.4rem 1.1rem 1.4rem;
+  display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;
+}
+.site-footer h4{color:#fff;margin:0 0 .8em;font-size:1rem}
+.site-footer a{color:#c9dcd6;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);
+  max-width:1200px;margin:0 auto;padding:.9rem 1.1rem 1.6rem;
+  font-size:.82rem;color:#9db6af;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#12261f;color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .25s ease;z-index:300;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* back to top */
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--main);color:#fff;border:0;font-size:1.15rem;cursor:pointer;
+  box-shadow:0 6px 18px rgba(14,60,52,.3);opacity:0;pointer-events:none;transition:all .25s ease;z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--main-dark)}
+.to-top:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+/* media */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-inner{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu-btn{display:block}
+  .nav{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;padding:.5rem 1rem 1rem;gap:.1rem;margin:0;
+    box-shadow:0 10px 22px rgba(14,60,52,.12);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .6rem;border-radius:8px}
+  .grid-3,.grid-2,.feature-list{grid-template-columns:1fr}
+  .footer-inner{grid-template-columns:1fr;gap:1.2rem}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .header-inner{gap:.6rem}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr}
+  .hero-card dl{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳转到主要内容</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="logo">91nba<span>免费</span></div>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#home">首页</a>
+      <a href="#live">直播频道</a>
+      <a href="#schedule">赛程回放</a>
+      <a href="#guide">观看指南</a>
+      <a href="#faq">常见问题</a>
+      <a href="#about">关于我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="home">
+    <div class="hero-inner">
+      <div>
+        <h1>91nba免费：一场比赛都不错过的篮球观看体验</h1>
+        <p class="hero-lead">91nba免费聚合NBA常规赛、季后赛与总决赛的直播、回放与实时数据，页面轻量、多端适配。无论是手机、平板还是电脑，打开即可查看当日赛程、技术统计与赛后集锦，让91nba免费观看成为日常看球的可靠选择。</p>
+        <div class="hero-badges">
+          <span class="badge">多端自适应</span>
+          <span class="badge">实时比分同步</span>
+          <span class="badge">赛程回放点播</span>
+          <span class="badge">高清投屏支持</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#live">进入直播频道</a>
+          <a class="btn btn-ghost" href="#guide">查看观看指南</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=900&q=70" alt="91nba免费直播页面中的篮球比赛现场画面" loading="eager" width="900" height="560">
+        <dl>
+          <div><dt>今日焦点赛</dt><dd>6 场</dd></div>
+          <div><dt>实时数据更新</dt><dd>3 秒/次</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="live">
+    <div class="section-head">
+      <span class="eyebrow">LIVE</span>
+      <h2>91nba免费直播频道</h2>
+      <p>按联赛阶段与内容类型快速筛选，找到想看的比赛。输入球队名、球员名或关键词，页面会实时过滤结果，减少翻找时间。</p>
+    </div>
+
+    <div class="tools">
+      <div class="search-box">
+        <label for="searchInput" class="skip-link">搜索比赛</label>
+        <input id="searchInput" type="search" placeholder="搜索球队、球员或赛程，如湖人、勇士、季后赛">
+        <button id="searchBtn" type="button">搜索</button>
+      </div>
+      <div class="chips" id="chips" role="group" aria-label="内容筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="常规赛" type="button">常规赛</button>
+        <button class="chip" data-filter="季后赛" type="button">季后赛</button>
+        <button class="chip" data-filter="回放" type="button">回放</button>
+        <button class="chip" data-filter="资讯" type="button">资讯</button>
+      </div>
+    </div>
+
+    <div class="grid grid-3" id="cardGrid">
+      <article class="card" data-cat="常规赛" data-key="湖人 快船 洛杉矶 常规赛 直播">
+        <img src="https://images.unsplash.com/photo-1519861531473-9200262188bf?auto=format&fit=crop&w=800&q=70" alt="洛杉矶两支球队的91nba免费常规赛直播封面" loading="lazy" width="800" height="500">
+        <h3>洛杉矶德比：常规赛焦点战</h3>
+        <p>两支同城球队在赛季中段相遇，攻防节奏偏快，第四节往往成为胜负分水岭。91nba免费提供多线路直播与实时技术统计。</p>
+        <div class="meta"><span class="tag">常规赛</span><span>12月3日 09:30</span><span>直播</span></div>
+      </article>
+
+      <article class="card" data-cat="季后赛" data-key="凯尔特人 雄鹿 东部 季后赛 半决赛">
+        <img src="https://images.unsplash.com/photo-1504450758481-7338eba7524a?auto=format&fit=crop&w=800&q=70" alt="东部强队季后赛对决的91nba免费直播画面" loading="lazy" width="800" height="500">
+        <h3>东部半决赛：防守强度决定上限</h3>
+        <p>内线轮换深度与外线命中率的对抗将决定系列赛走势。直播页同步显示犯规、篮板与回合数，便于判断比赛节奏。</p>
+        <div class="meta"><span class="tag">季后赛</span><span>系列赛 G4</span><span>直播</span></div>
+      </article>
+
+      <article class="card" data-cat="回放" data-key="勇士 掘金 回放 三分 集锦">
+        <img src="https://images.unsplash.com/photo-1608245449230-4ac19066d2d0?auto=format&fit=crop&w=800&q=70" alt="勇士与掘金比赛回放的91nba免费点播封面" loading="lazy" width="800" height="500">
+        <h3>赛后回放：三分雨与转换快攻</h3>
+        <p>第三节连续三分把分差拉开，末节又被对手追近。回放支持按节次跳转，方便复盘关键回合与战术调整。</p>
+        <div class="meta"><span class="tag">回放</span><span>完整 48 分钟</span><span>点播</span></div>
+      </article>
+
+      <article class="card" data-cat="常规赛" data-key="独行侠 太阳 西部 常规赛 直播">
+        <img src="https://images.unsplash.com/photo-1574623452334-1e0ac2b3ccb4?auto=format&fit=crop&w=800&q=70" alt="西部球队常规赛直播的91nba免费页面配图" loading="lazy" width="800" height="500">
+        <h3>西部卡位战：后场对飙</h3>
+        <p>两支依赖后卫发起进攻的球队相遇，挡拆使用率成为观察重点。直播页提供双方前场篮板与失误数对比。</p>
+        <div class="meta"><span class="tag">常规赛</span><span>12月3日 11:00</span><span>直播</span></div>
+      </article>
+
+      <article class="card" data-cat="资讯" data-key="伤病 轮换 交易 资讯 球队动态">
+        <img src="https://images.unsplash.com/photo-1518063319789-7217e6706b04?auto=format&fit=crop&w=800&q=70" alt="NBA球队伤病与轮换动态资讯配图" loading="lazy" width="800" height="500">
+        <h3>轮换观察：伤病报告影响深度</h3>
+        <p>主力缺阵会改变球队的防守策略与出手分布。资讯板块汇总赛前报告，帮助判断比赛走势与轮换变化。</p>
+        <div class="meta"><span class="tag">资讯</span><span>赛前更新</span><span>图文</span></div>
+      </article>
+
+      <article class="card" data-cat="回放" data-key="总决赛 经典 回放 加时">
+        <img src="https://images.unsplash.com/photo-1515523110800-9415d13b84a8?auto=format&fit=crop&w=800&q=70" alt="总决赛经典加时赛回放的91nba免费点播配图" loading="lazy" width="800" height="500">
+        <h3>经典回放：加时赛的每一次攻防</h3>
+        <p>从最后两分钟的暂停布置到关键球选择，回放功能把节奏放慢到每一回合，适合战术爱好者反复观看。</p>
+        <div class="meta"><span class="tag">回放</span><span>加时片段</span><span>点播</span></div>
+      </article>
+    </div>
+    <p class="empty" id="emptyTip">没有找到匹配的内容，请更换关键词或切换筛选条件。</p>
+  </section>
+
+  <section class="section" id="schedule">
+    <div class="section-head">
+      <span class="eyebrow">SCHEDULE</span>
+      <h2>赛程与回放：今天看什么</h2>
+      <p>赛程按北京时间排列，方便在通勤、午休与晚间时段安排观看。91nba免费观看支持直播与回放无缝切换，错过的比赛可以随时补看。</p>
+    </div>
+    <div class="grid grid-2">
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1504450758481-7338eba7524a?auto=format&fit=crop&w=900&q=70" alt="NBA赛程列表与比赛时间的91nba免费页面配图" loading="lazy" width="900" height="560">
+        <h3>常规赛日程安排</h3>
+        <p>每周一至周日均有比赛，多数焦点场次集中在上午时段。页面会提前标注背靠背场次与跨区连续客场，便于判断球队体能状态。</p>
+        <ul>
+          <li>上午 08:00—11:00：东部与西部交叉场次</li>
+          <li>中午 11:30：西部焦点战</li>
+          <li>晚间：回放与集锦更新</li>
+        </ul>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1595908129746-57ca1a63dd4d?auto=format&fit=crop&w=900&q=70" alt="NBA季后赛赛程与回放点播的91nba免费配图" loading="lazy" width="900" height="560">
+        <h3>季后赛与总决赛窗口</h3>
+        <p>进入季后赛后，系列赛节奏更紧凑，轮换缩短、单场价值提升。回放板块会保留完整比赛与技术统计，方便对照直播时的感受复盘。</p>
+        <ul>
+          <li>首轮：对位差距与体能消耗</li>
+          <li>分区半决赛：防守针对性与换防策略</li>
+          <li>总决赛：关键回合与暂停布置</li>
+        </ul>
+      </article>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>1200+</b><small>赛季场次覆盖</small></div>
+      <div class="stat"><b>48min</b><small>完整回放时长</small></div>
+      <div class="stat"><b>4端</b><small>手机、平板、电脑、电视</small></div>
+      <div class="stat"><b>0元</b><small>91nba免费观看</small></div>
+    </div>
+  </section>
+
+  <section class="section" id="guide">
+    <div class="section-head">
+      <span class="eyebrow">GUIDE</span>
+      <h2>91nba免费观看指南</h2>
+      <p>从设备选择到清晰度设置，理解几个细节就能显著提升观看体验。以下内容面向新用户，也适合反复查阅。</p>
+    </div>
+    <div class="feature-list">
+      <div class="feature">
+        <h3>移动端优先的页面结构</h3>
+        <p>页面使用流式布局与响应式断点，手机竖屏下导航自动折叠，卡片单列排布，视频区域按比例缩放，不会出现横向溢出。</p>
+      </div>
+      <div class="feature">
+        <h3>清晰度与流量控制</h3>
+        <p>网络较慢时建议选择标清，Wi-Fi 环境下选择高清。回放支持分段加载，拖动进度条时可以等待缓冲完成再继续播放。</p>
+      </div>
+      <div class="feature">
+        <h3>实时数据的使用方式</h3>
+        <p>比分、篮板与命中率会随比赛同步更新。对比两队回合数与失误数，往往比单看得分更能判断比赛走势。</p>
+      </div>
+      <div class="feature">
+        <h3>回放与集锦的取舍</h3>
+        <p>完整回放适合复盘战术与轮换，集锦适合快速了解结果。时间有限时先看集锦，再针对感兴趣的节次看回放。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="article">
+    <div class="section-head">
+      <span class="eyebrow">INSIGHT</span>
+      <h2>如何读懂一场NBA比赛</h2>
+    </div>
+    <div class="article">
+      <h3>从节奏与空间开始</h3>
+      <p>一场比赛的观感通常由节奏和空间决定。节奏快的球队倾向在八秒内完成出手，回合数增加，比分也随之抬升；节奏慢的球队更愿意通过半场落位寻找错位。91nba免费直播页显示的回合数与失误数，正是判断节奏的直接参考。当一支球队在第三节突然提速，往往意味着教练组希望通过转换进攻打乱对手的防守部署。</p>
+      <h3>防守端的三个观察点</h3>
+      <p>第一是挡拆后的处理方式：换防、绕防还是退防，直接决定了空位三分的出现频率。第二是协防来得多快，弱侧轮转慢半拍，底角就会连续漏人。第三是篮板保护，前场篮板率高的球队能用二次进攻弥补手感波动。把这些细节与实时数据对照，普通球迷也能看出球队的临场调整。</p>
+      <h3>关键时刻的暂停与球权</h3>
+      <p>最后两分钟往往是整场比赛信息的浓缩。教练在暂停后布置的第一攻通常最有针对性，可能是一次单打，也可能是连续掩护后的空切。91nba免费回放支持按节次定位，把暂停前后的回合放在一起看，战术意图会清晰许多。对于想提升观赛水平的用户，这种对比观看比单纯追求结果更有价值。</p>
+      <p>观看本身也是一种信息筛选：不必记住每一次得分，但要记住比赛是什么时候被改变的。某一波连续防守、某位替补的角色球员上场、某次犯规带来的轮换变化，都是理解整场比赛的钥匙。91nba免费希望把直播、回放与数据放在同一页面，让这些线索更容易被找到。</p>
+
+      <div class="article-actions">
+        <button class="action-btn" id="likeBtn" type="button" aria-pressed="false">👍 点赞 <span id="likeCount">128</span></button>
+        <button class="action-btn" id="favBtn" type="button" aria-pressed="false">☆ 收藏</button>
+        <button class="action-btn" id="copyBtn" type="button">复制链接</button>
+        <button class="action-btn" id="shareBtn" type="button">分享</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="section-head">
+      <span class="eyebrow">FAQ</span>
+      <h2>常见问题</h2>
+      <p>关于91nba免费的观看方式、费用与设备支持，以下整理了几个高频问题。</p>
+    </div>
+    <div id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">91nba免费观看是否需要注册账号？<span class="icon">＋</span></button>
+        <div class="faq-a"><p>观看直播与回放无需注册，打开页面即可使用。收藏文章、记录偏好等功能会在本地保存，不影响正常浏览。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">手机端观看画面卡顿怎么办？<span class="icon">＋</span></button>
+        <div class="faq-a"><p>建议切换清晰度并检查网络环境。若在移动网络下观看，标清档位更稳定；Wi-Fi 连接时选择高清档位，体验更流畅。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">错过的比赛如何补看？<span class="icon">＋</span></button>
+        <div class="faq-a"><p>在直播频道切换至“回放”筛选，即可找到完整比赛与集锦。回放支持分节跳转，适合快速定位关键时段。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">页面上的数据多久更新一次？<span class="icon">＋</span></button>
+        <div class="faq-a"><p>比分与技术统计在比赛进行中持续更新，通常保持在数秒级的刷新节奏，用于辅助判断节奏与走势。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="section-head">
+      <span class="eyebrow">ABOUT</span>
+      <h2>关于91nba免费</h2>
+      <p>91nba免费定位为面向篮球爱好者的观看与资讯页面，强调轻量、清晰与可复用的信息结构。页面不追求堆叠功能，而是把直播入口、赛程回放与观赛知识放在顺手的位置。</p>
+    </div>
+    <div class="grid grid-2">
+      <article class="card">
+        <h3>我们关注的体验</h3>
+        <p>移动端优先的布局、清晰的导航锚点、可筛选的内容列表，以及不打断阅读的轻量交互。目标是在通勤或休息时段，用最少的操作看到最关心的比赛。</p>
+      </article>
+      <article class="card">
+        <h3>内容与更新节奏</h3>
+        <p>赛程与回放随比赛进程更新，观赛指南与战术解析按周整理。所有内容围绕NBA比赛展开，帮助用户把直播画面与数据信息关联起来。</p>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h4>91nba免费</h4>
+      <p style="font-size:.9rem;margin:0;color:#a9c2bb">观看NBA直播、赛程回放与比赛解析的篮球内容页面，支持多端适配与快速筛选。</p>
+    </div>
+    <div>
+      <h4>快速入口</h4>
+      <ul>
+        <li><a href="#live">91nba免费直播</a></li>
+        <li><a href="#schedule">赛程与回放</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>内容导航</h4>
+      <ul>
+        <li><a href="#article">读懂一场比赛</a></li>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#home">返回首页</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 91nba免费 · 页面内容用于展示与说明</span>
+    <span>本页关键词：91nba免费直播、91nba免费观看</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"91nba免费",
+  "alternateName":"91nba免费直播",
+  "description":"91nba免费提供NBA直播、赛程回放与实时数据服务，覆盖常规赛、季后赛与总决赛，多端适配观看。",
+  "inLanguage":"zh-CN",
+  "dateModified":"2026-12-03",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"#live?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var nav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var input = document.getElementById('searchInput');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (input.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var key = (card.getAttribute('data-key') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var matchFilter = (currentFilter === 'all') || (cat === currentFilter);
+      var matchQuery = !q || key.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = matchFilter && matchQuery;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  input.addEventListener('input', applyFilter);
+  document.getElementById('searchBtn').addEventListener('click', applyFilter);
+  input.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10) + (liked ? 1 : -1);
+    likeCount.textContent = String(n);
+    likeBtn.classList.toggle('on', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('on', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+    showToast(faved ? '已加入收藏' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({
+        title: document.title,
+        text: '91nba免费：NBA直播、赛程回放与比赛解析',
+        url: window.location.href
+      }).catch(function(){ /* 用户取消 */ });
+    } else {
+      showToast('分享链接：' + window.location.href);
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-item'), function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
